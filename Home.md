@@ -5,11 +5,14 @@ Add or remove nodes by holding and releasing **Alt**
 ![](https://i.imgur.com/2IHt0Pv.gif)
 
 ---
+
 ### Resize and snap to containing nodes
 
 Resize the node and release to snap to containing nodes
 
 ![](https://i.imgur.com/uXGwGcq.gif)
+
+---
 
 ### Comment controls
 
@@ -18,6 +21,7 @@ Some cases it may useful to use the comment control buttons
 ![](https://i.imgur.com/hK4W1lH.gif)
 
 ---
+
 ### Color Presets
 
 Create presets under
@@ -30,16 +34,20 @@ A button will be created for each style preset
 ![](https://i.imgur.com/rbfD4xy.gif)
 
 ---
+
 ### Randomize color button
 
 ![](https://i.imgur.com/u5SkKub.gif)
 
 ---
+
 ### Header Comment
 
 *  Convert a node to a header comment. This is a floating comment node which contains no nodes.
 
 ![](https://i.imgur.com/vOLaUXV.gif)
+
+---
 
 ### Disable comment controls
 
