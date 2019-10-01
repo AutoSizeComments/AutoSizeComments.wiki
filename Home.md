@@ -24,7 +24,9 @@ Some cases it may useful to use the comment control buttons
 
 ### Color Presets
 
-Create presets under `Editor Settings > Auto Size Comments > Styles > Preset Styles`
+Create presets under 
+
+* `Editor Settings > Auto Size Comments > Styles > Preset Styles`
 
 A button will be created for each style preset
 
@@ -50,6 +52,8 @@ Convert a node to a header comment. This is a floating comment node which contai
 
 ### Disable comment controls
 
-Disable any comment controls or buttons you do not use under `Editor Settings > Auto Size Comments > Controls`
+Disable any comment controls or buttons you do not use under
+
+* `Editor Settings > Auto Size Comments > Controls`
 
 ![](https://i.imgur.com/6iNk294.png)
