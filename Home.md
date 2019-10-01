@@ -1,5 +1,3 @@
-# Add and remove nodes from the comment box
-
 ### Drag node into comment box
 
 Add or remove nodes by holding and releasing **Alt**
