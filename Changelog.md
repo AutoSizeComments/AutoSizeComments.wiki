@@ -1,6 +1,6 @@
 ### 2.3.0 (31 May 2021)
 
-* Added notification to suggest ASC settings when have the BlueprintAssist plugin installed
+* Added notification to suggest ASC settings when the BlueprintAssist plugin is enabled
 * Added settings `bIgnoreKnotNodesWhenResizing`, `bIgnoreKnotNodesWhenPressingAlt`
 * Fixed compile issues with UE5
 
