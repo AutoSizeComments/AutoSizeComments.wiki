@@ -1,3 +1,8 @@
+### 2.3.1
+
+* Change suggested settings for the BlueprintAssist plugin to only `bIgnoreKnotNodesWhenPressingAlt`
+* Fix issue with bad collision for comment corners
+
 ### 2.3.0 (31 May 2021)
 
 * Added notification to suggest ASC settings when the BlueprintAssist plugin is enabled
