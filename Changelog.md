@@ -1,6 +1,6 @@
 ### 2.3.1
 
-* Change suggested settings for the BlueprintAssist plugin to only `bIgnoreKnotNodesWhenPressingAlt`
+* Change suggested settings for the BlueprintAssist plugin to only `bIgnoreKnotNodesWhenPressingAlt: true`
 * Fix issue with bad collision for comment corners
 
 ### 2.3.0 (31 May 2021)
