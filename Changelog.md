@@ -1,3 +1,9 @@
+### 2.3.3
+* Added Linux to Whitelist Platforms
+
+### 2.3.2
+* Fix issue where plugin was starting up when building the game
+
 ### 2.3.1
 
 * Change suggested settings for the BlueprintAssist plugin to only `bIgnoreKnotNodesWhenPressingAlt: true`
