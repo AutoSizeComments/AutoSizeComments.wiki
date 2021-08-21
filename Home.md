@@ -1,6 +1,6 @@
 ### Drag node into comment box
 
-Add or remove nodes by holding and releasing **Alt**
+Add or remove nodes by holding and releasing `Alt`
 
 ![](https://i.imgur.com/2IHt0Pv.gif)
 
@@ -8,7 +8,9 @@ Add or remove nodes by holding and releasing **Alt**
 
 ### Resize and snap to containing nodes
 
-Resize the node and release to snap to containing nodes
+Resize the node and release to snap to containing nodes.
+
+Press `SHIFT + Left Mouse Button` to resize. This can be changed in the settings, search for `Resize Chord`.
 
 ![](https://i.imgur.com/uXGwGcq.gif)
 
