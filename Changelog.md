@@ -1,3 +1,9 @@
+### 2.4.0
+* Added setting `Resize Chord` which allows users to change the key chord required to resize the node
+* The default keychord to resize nodes is now `SHIFT + Left Mouse Button`
+* Fix issue where node would consume on drop mouse events
+* Fix compile issues with 4.27
+
 ### 2.3.3
 * Added Linux to Whitelist Platforms
 
