@@ -1,3 +1,13 @@
+### 3.0.0
+
+* Comment Node Cache file will save when saving a graph
+    * Added setting `Save comment data on saving graph`
+    * Added setting `Save comment data on exit`
+* Newly created nodes will auto-insert into existing comment nodes depending on which node / pin you dragged off
+    * Added setting `AutoInsertComment` with values `{ Never, Surrounded, Always (default) }`
+* Improvements to issue where comments would temporarily disappear until you move them into viewport
+* Node selection is cleared when starting to resize a comment
+
 ### 2.4.0
 * Added setting `Resize Chord` which allows users to change the key chord required to resize the node
 * The default keychord to resize nodes is now `SHIFT + Left Mouse Button`
