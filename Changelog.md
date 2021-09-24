@@ -1,3 +1,7 @@
+### 3.0.1
+* Fix issues when alt dragging nodes
+* Fix issue #9: crash on editor startup
+
 ### 3.0.0
 
 * Comment Node Cache file will save when saving a graph
