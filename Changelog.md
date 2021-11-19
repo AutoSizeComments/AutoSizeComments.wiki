@@ -1,3 +1,7 @@
+### 3.0.2
+* Contained nodes are now highlighted when the comment is selected
+* Fix `Global show bubble when zoomed` not applying correctly
+
 ### 3.0.1
 * Fix issues when alt dragging nodes
 * Fix issue #9: crash on editor startup
