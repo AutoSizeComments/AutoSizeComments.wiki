@@ -1,3 +1,6 @@
+### 3.0.3
+* Fix issue where node highlighting would not be reset after the comment was deleted
+
 ### 3.0.2
 * Contained nodes are now highlighted when the comment is selected
 * Fix `Global show bubble when zoomed` not applying correctly
