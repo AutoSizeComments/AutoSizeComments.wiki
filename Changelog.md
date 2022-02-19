@@ -1,3 +1,8 @@
+### 3.0.4
+* Fix issue with auto insert comment behaviour not working
+* Change plugin type to EditorNoCommandlet
+* Potential fix for issue #13 where comments would lose the nodes inside
+
 ### 3.0.3
 * Fix issue where node highlighting would not be reset after the comment was deleted
 
