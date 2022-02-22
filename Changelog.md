@@ -1,3 +1,6 @@
+### 3.0.5
+* Fix issue #14 where users could not drag off pin on certain graphs
+
 ### 3.0.4
 * Fix issue with auto insert comment behaviour not working
 * Change plugin type to EditorNoCommandlet
