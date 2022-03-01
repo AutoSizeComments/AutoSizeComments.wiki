@@ -1,3 +1,6 @@
+### 3.0.6
+* Fix compile issues with UE5 preview
+
 ### 3.0.5
 * Fix issue #14 where users could not drag off pin on certain graphs
 
