@@ -1,3 +1,11 @@
+### 3.1.0
+* Header style comments are stored in the cache file instead of being detected by color
+* Add setting `Highlight Containing Nodes On Selection` (enabled by default)
+* Fix issue where highlighted state would not be reset when an offscreen comment was deselected
+* Fix issue where nested comments would need to be selected twice before being able to be moved
+* (Potential) Fix for issue where comments would forget containing nodes 
+* Remove ignored control rig graph in UE5 and later (you may need to manually remove it from the setting `Ignored Graphs`)
+
 ### 3.0.6
 * Fix compile issues with UE5 preview
 
