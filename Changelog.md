@@ -1,4 +1,5 @@
-### 3.1.0
+### 3.1.0 (*beta*)
+**Since there are a number of major changes I will not be releasing this on the marketplace for a week or so. You can grab the [release here on github](https://github.com/fpwong/AutoSizeComments/releases/tag/v3.1.0-beta)**
 * Header style comments are stored in the cache file instead of being detected by color
 * Add setting `Highlight Containing Nodes On Selection` (enabled by default)
 * Fix issue where highlighted state would not be reset when an offscreen comment was deselected
