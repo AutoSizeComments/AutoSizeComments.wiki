@@ -5,7 +5,7 @@
    * `Disabled`
    * If you have source control enabled it is recommended to use Reactive or Disabled resizing mode as even zooming in / out the graph can cause the comments to change.
 * Add `Resize button` to the comment controls when Reactive or Disabled resizing mode is enabled. Resizes the comment to fit the containing nodes.
-* Add setting `Fix sort depth issue (experimental)`. Fix issue #18 where newly created comments and newly nested comments would not take input until recompiling.
+* Add setting `Enabled Fix For Sort Depth Issue (experimental)`. Fix issue #18 where newly created comments and newly nested comments would not take input until recompiling.
 * Add setting `Highlight Containing Nodes On Selection` (enabled by default)
 * Header style comments are stored in the cache file instead of being detected by color
 * Fix issue where highlighted state would not be reset when an offscreen comment was deselected
