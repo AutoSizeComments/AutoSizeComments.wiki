@@ -1,7 +1,13 @@
-### 3.1.0 (*beta*)
-**Since there are a number of major changes I will not be releasing this on the marketplace for a week or so. You can grab the [release here on github](https://github.com/fpwong/AutoSizeComments/releases/tag/v3.1.0-beta)**
-* Header style comments are stored in the cache file instead of being detected by color
+### 3.1.0
+* Add setting `Resizing Mode`. Determines when the comments decide to resize to their containing nodes:
+   * `Always (default)` On tick
+   * `Reactive (experimental)` On detecting containing node movement
+   * `Disabled`
+   * If you have source control enabled it is recommended to use Reactive or Disabled resizing mode as even zooming in / out the graph can cause the comments to change.
+* Add `Resize button` to the comment controls when Reactive or Disabled resizing mode is enabled. Resizes the comment to fit the containing nodes.
+* Add setting `Fix sort depth issue (experimental)`. Fix issue #18 where newly created comments and newly nested comments would not take input until recompiling.
 * Add setting `Highlight Containing Nodes On Selection` (enabled by default)
+* Header style comments are stored in the cache file instead of being detected by color
 * Fix issue where highlighted state would not be reset when an offscreen comment was deselected
 * Fix issue where nested comments would need to be selected twice before being able to be moved
 * (Potential) Fix for issue where comments would forget containing nodes 
