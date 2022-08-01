@@ -1,3 +1,7 @@
+### 3.1.1
+* Fix crash when previewing a collapsed graph node which contains comments
+* Fix issue #20 fail to compile plugin on Linux
+
 ### 3.1.0
 * Add setting `Resizing Mode`. Determines when the comments decide to resize to their containing nodes:
    * `Always (default)` On tick
