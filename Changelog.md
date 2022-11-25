@@ -1,3 +1,12 @@
+### 3.1.4
+* Fix crash when closing editor with source control enabled (issue #23)
+
+### 3.1.3
+* Fix issue where AnchorBox corner brush was missing
+
+### 3.1.2
+* Show notification to enable Reactive resizing mode when source control is enabled
+
 ### 3.1.1
 * Fix crash when previewing a collapsed graph node which contains comments
 * Fix issue #20 fail to compile plugin on Linux
