@@ -1,6 +1,6 @@
 ### 3.1.5
 * Add setting `Cache Save Location`. Choose to save the cache file in the `Project/Saved` or `Plugin` folder.
-* Fix crash when closing editor due to unloaded source control module
+* Fix hitting assert when closing editor due to unloaded source control module
 
 ### 3.1.4
 * Fix crash when closing editor with source control enabled (issue #23)
